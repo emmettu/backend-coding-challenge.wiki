@@ -1,5 +1,3 @@
-# Design
-
 The goal of this project for me was to make this service usable and robust, bellow I outline the features that increase usability and robustness.
 
 ## Response Message:
