@@ -67,7 +67,7 @@ The difference of the values is the absolute value of the difference between que
 The score is then calculated from the normalized values:
 
 ```
-score = 1 / (diff + 1)
+score = 1 - diff
 ```
 
 The score returned is the average score across all query parameters.
